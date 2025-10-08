@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #ffe8f5;
+}
+
+/* Contenedor general */
+.contenedor-general {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+/* Header */
+.header {
+    width: 100%;
+    background-color: #ff99cc;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1.1em;
+}
+
+/* Menú de navegación */
+.menu {
+    width: 100%;
+    background-color: #ffccdd;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.menu a {
+    color: #ff1493;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    margin: 0 5px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #ff99cc;
+    color: white;
+}
+
+/* Contenedor flex para contenido principal y barra lateral */
+.contenedor-flex {
+    display: flex;
+}
+
+/* Contenido total */
+.contenido-total {
+    width: 70%;
+}
+
+/* Contenido principal */
+.contenido-principal {
+    width: 100%;
+    padding: 30px;
+    background-color: #fff5f9;
+}
+
+.contenido-principal h2 {
+    text-align: center;
+    color: #ff69b4;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+/* Grid de cajas */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.caja {
+    background-color: #591e53;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: all 0.3s;
+}
+
+.caja:hover {
+    background-color: #cf5391;
+    transform: scale(1.05);
+}
+
+/* Barra lateral */
+.barra-lateral {
+    width: 30%;
+    background-color: #ffe0f0;
+    padding: 30px 20px;
+}
+
+.barra-lateral h3 {
+    color: #ff1493;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.novedad {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #ff69b4;
+}
+
+.novedad p {
+    color: #ff1493;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    background-color: #ff99cc;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    font-weight: 600;
+}
